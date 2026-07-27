@@ -10,7 +10,7 @@
 
     "modules-left": ["sway/workspaces"],
     "modules-center": ["custom/applauncher"],
-    "modules-right": ["network", "battery", "pulseaudio", "tray", "clock"],
+    "modules-right": ["network", "battery", "backlight", "pulseaudio", "tray", "clock"],
 
     "sway/workspaces" : {
         "all-outputs" : false,
@@ -72,5 +72,14 @@
             "󱊢",
             "󱊣"
         ]
+    },
+
+    "backlight": {
+        "device": "intel_backlight",
+        "format": "{icon} {percent}%",
+        "format-icons": ["", ""],
+        "on-scroll-up": "brightnessctl set +5%",
+        "on-scroll-down": "brightnessctl set 5%-",
+    	"tooltip": false
     }
 }

@@ -1,7 +1,7 @@
 @import "/home/tobey/.cache/wal/colors-waybar.css";
 
 * {
-  font-family: Fantasque Sans Mono;
+  font-family: Wumpus Mono Pro;
   background: transparent;
   color: @foreground;
 }
